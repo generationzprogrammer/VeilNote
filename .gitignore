@@ -1,0 +1,16 @@
+# 只收录程序源码、测试和项目说明。用户资料、构建输出和美术留在本地。
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/pyproject.toml
+!/requirements.txt
+!/main.py
+!/build.py
+!/veilnote/
+/veilnote/*
+!/veilnote/*.py
+!/tests/
+/tests/*
+!/tests/*.py
